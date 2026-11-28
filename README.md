@@ -167,27 +167,27 @@ Developed charts to represent the analysis:
 
 ## Main Dashboard
 
-![Dashboard]()
+![Dashboard](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Dashboard.png)
 
 ## Total Profit by Payment Method
 
-![Total Profit by Payment Method]()
+![Total Profit by Payment Method](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Total%20Profit%20by%20Payment%20Methods.png)
 
 ## Total Revenue by Product Line
 
-![Total Revenue by Product Line]()
+![Total Revenue by Product Line](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Total%20Revenue%20by%20Product%20Line.png)
 
 ## Revenue, Expenses & Profit by Category
 
-![Revenue, Expenses & Profit by Category]()
+![Revenue, Expenses & Profit by Category](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Total%20Revenue_Expenses_profit%20by%20Category.png)
 
 ## Number of Transactions by Region
 
-![Number of Transactions by Region]()
+![Number of Transactions by Region](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Transaction%20by%20Region.png)
 
 ## Average Expenses by Department
 
-![Average Expenses by Department]()
+![Average Expenses by Department](https://github.com/pcofficial29/Business-Performance-Financial-Analytics/blob/main/Avg%20Expense%20by%20Category.png)
 
 # Connect
 I am continuously developing my skills in Data Analytics, Business Intelligence, and Data Visualization.
