@@ -165,6 +165,30 @@ Developed charts to represent the analysis:
 
 # Screenshots / Demos
 
+## Main Dashboard
+
+![Dashboard]()
+
+## Total Profit by Payment Method
+
+![Total Profit by Payment Method]()
+
+## Total Revenue by Product Line
+
+![Total Revenue by Product Line]()
+
+## Revenue, Expenses & Profit by Category
+
+![Revenue, Expenses & Profit by Category]()
+
+## Number of Transactions by Region
+
+![Number of Transactions by Region]()
+
+## Average Expenses by Department
+
+![Average Expenses by Department]()
+
 # Connect
 I am continuously developing my skills in Data Analytics, Business Intelligence, and Data Visualization.
 
