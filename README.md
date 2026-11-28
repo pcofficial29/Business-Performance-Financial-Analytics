@@ -166,3 +166,11 @@ Developed charts to represent the analysis:
 # Screenshots / Demos
 
 # Connect
+I am continuously developing my skills in Data Analytics, Business Intelligence, and Data Visualization.
+
+Feel free to explore this project, share your feedback, or connect with me.
+
+**LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/prema-chowdhury-aab8483a6)
+
+**GitHub:** [My GitHub Profile](https://github.com/pcofficial29)
+
