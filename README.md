@@ -1,4 +1,7 @@
 # Business-Performance-Financial-Analytics
+An end-to-end Excel data analytics project focused on analysing business transactions, financial performance, revenue distribution, profitability, regional performance, product lines, and departmental expenses using Excel, Pivot Tables, charts, and interactive dashboards.
+
+**Author:** Prema Chowdhury | Data Analyst
 
 # Disclaimer
 This project is developed for learning and portfolio demonstration purposes. The transaction dataset is used to demonstrate practical Excel data analysis, financial reporting, Pivot Tables, data visualization, and dashboard development. The workbook does not represent verified financial information from a real organization.
